@@ -1,0 +1,20 @@
+{
+  "name": "render",
+  "package": "render",
+  "version": "1.0.0",
+  "title": "مكتبة render — مكتبة render للغة APL للغة APL",
+  "description": "مكتبة render للغة APL. كلمات عربية للغة APL تلف حزمة render.",
+  "entry": "render_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "render"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "render"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-render"
+}
